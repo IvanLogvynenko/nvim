@@ -17,4 +17,4 @@ vim.keymap.set("n", "<leader>gt", fzf.lsp_typedefs, { desc = "Type definition (f
 vim.keymap.set("n", "<leader>gr", fzf.lsp_references, { desc = "References (fzf)" })
 vim.keymap.set("n", "<leader>gi", fzf.lsp_implementations, { desc = "Implementation (fzf)" })
 
-vim.keymap.set("n", "C-L", ":lsp restart<CR>")
+vim.keymap.set("n", "<C-L>", ":restart<CR>")

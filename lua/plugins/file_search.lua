@@ -6,7 +6,6 @@ vim.pack.add({
 })
 
 local fzf = require('fzf-lua')
-fzf.register_ui_select()
 fzf.setup({
 	keymap = {
 		fzf = {
@@ -16,6 +15,7 @@ fzf.setup({
 		},
 	}
 })
+fzf.register_ui_select()
 
 
 vim.keymap.set("n", "<leader>q", fzf.files, { desc = "Fzf Files" })
