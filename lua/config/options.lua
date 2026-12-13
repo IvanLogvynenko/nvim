@@ -19,7 +19,7 @@ vim.opt.smartcase = true
 vim.opt.incsearch = true
 
 -- UI
-vim.opt.mouse = v
+vim.opt.mouse = "v"
 vim.opt.number = true
 vim.opt.numberwidth = 4
 vim.opt.relativenumber = true
@@ -30,3 +30,5 @@ vim.opt.shell = "/bin/zsh"
 
 vim.g.loaded_netrw = 1
 vim.g.loaded_netrwPattern = 1
+
+vim.o.sessionoptions="blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions"
